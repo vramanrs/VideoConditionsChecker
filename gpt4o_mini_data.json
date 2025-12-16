@@ -1,0 +1,450 @@
+[
+    {
+        "video_id": "81521",
+        "objects": [
+            "wooden spoon"
+        ],
+        "event_caption": "putting wooden spoon that cannot actually stand upright on the table, so it falls on its side",
+        "conditions": {
+            "preconditions": [
+                "The wooden spoon is present.",
+                "The table is flat and stable.",
+                "The spoon is designed in such a way that it cannot stand upright.",
+                "The spoon is held upright."
+            ],
+            "postconditions": [
+                "The wooden spoon is lying on its side on the table.",
+                "The table is motionless."
+            ]
+        },
+        "input_tokens": 65,
+        "output_tokens": 55,
+        "total_tokens": 120,
+        "cost": "$0.000043"
+    },
+    {
+        "video_id": "62474",
+        "objects": [
+            "highliner"
+        ],
+        "event_caption": "pretending to pick highliner up",
+        "conditions": {
+            "preconditions": [
+                "The highliner is present.",
+                "A hand/object is visible.",
+                "The hand/object is either close to, or in contact with the highliner."
+            ],
+            "postconditions": [
+                "The highliner is stationary."
+            ]
+        },
+        "input_tokens": 53,
+        "output_tokens": 66,
+        "total_tokens": 119,
+        "cost": "$0.000048"
+    },
+    {
+        "video_id": "203916",
+        "objects": [
+            "water bottle"
+        ],
+        "event_caption": "poking water bottle so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "A water bottle is present.",
+                "The water bottle is in contact with a surface.",
+                "The person has a finger or an object to poke the water bottle with.",
+                "The object/finger comes in contact with the water bottle.",
+                "The object/finger moves slightly."
+            ],
+            "postconditions": [
+                "The water bottle is largely in place or moves very little.",
+                "The contents of the water bottle are mostly undisturbed."
+            ]
+        },
+        "input_tokens": 60,
+        "output_tokens": 51,
+        "total_tokens": 111,
+        "cost": "$0.000040"
+    },
+    {
+        "video_id": "133167",
+        "objects": [
+            "marker"
+        ],
+        "event_caption": "pushing marker so that it slightly moves",
+        "conditions": {
+            "preconditions": [
+                "A marker is present.",
+                "The marker is in contact with a surface.",
+                "The person has a hand or object to push the marker with.",
+                "The hand/object comes in contact with the marker.",
+                "The hand/object moves slightly."
+            ],
+            "postconditions": [
+                "The marker is in contact with the surface.",
+                "The marker has moved slightly from its initial position."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 36,
+        "total_tokens": 91,
+        "cost": "$0.000030"
+    },
+    {
+        "video_id": "184621",
+        "objects": [
+            "currency"
+        ],
+        "event_caption": "currency falling like a feather or paper",
+        "conditions": {
+            "preconditions": [
+                "A currency note is present.",
+                "The currency note is released from a height."
+            ],
+            "postconditions": [
+                "The currency note falls slowly.",
+                "The currency note may flutter or sway during the fall."    
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 40,
+        "total_tokens": 95,
+        "cost": "$0.000032"
+    },
+    {
+        "video_id": "35628",
+        "objects": [
+            "lighter"
+        ],
+        "event_caption": "pretending to put lighter on a surface",
+        "conditions": {
+            "preconditions": [
+                "A lighter is present.",
+                "A hand/object holds the lighter.",
+                "The surface is available for the lighter to be placed on.",
+                "The lighter is in close proximity to the surface."
+            ],
+            "postconditions": [
+                "The lighter is away from the surface.",
+                "The hand/object holds the lighter."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 38,
+        "total_tokens": 93,
+        "cost": "$0.000031"
+    },
+    {
+        "video_id": "29556",
+        "objects": [
+            "bottle",
+            "bottle"
+        ],
+        "event_caption": "pretending to put bottle next to bottle",
+        "conditions": {
+            "preconditions": [
+                "There are two bottles.",
+                "A bottle is present and in contact with a surface.",
+                "A bottle is held by a hand/object.",
+                "The bottles are brought close to each other."
+            ],
+            "postconditions": [
+                "The bottles are away from each other.",
+                "The hand/object holds one of the bottles."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 52,
+        "total_tokens": 107,
+        "cost": "$0.000039"
+    },
+    {
+        "video_id": "156507",
+        "objects": [
+            "suitcase",
+            "hand"
+        ],
+        "event_caption": "pretending to scoop suitcase up with hand",
+        "conditions": {
+            "preconditions": [
+                "A suitcase is present.",
+                "The suitcase is resting on a surface.",
+                "A person's hand is visible.",
+                "The person's hand is either close to, or in contact with the suitcase."
+            ],
+            "postconditions": [
+                "The suitcase remains in place."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 47,
+        "total_tokens": 102,
+        "cost": "$0.000036"
+    },
+    {
+        "video_id": "70565",
+        "objects": [
+            "drawer"
+        ],
+        "event_caption": "pretending to open drawer without actually opening it",
+        "conditions": {
+            "preconditions": [
+                "A drawer is present.",
+                "The drawer is closed.",
+                "A person's hand is visible.",
+                "The person's hand is either close to, or in contact with the drawer."
+            ],
+            "postconditions": [
+                "The drawer remains closed."
+            ]
+        },
+        "input_tokens": 56,
+        "output_tokens": 55,
+        "total_tokens": 111,
+        "cost": "$0.000041"
+    },
+    {
+        "video_id": "7675",
+        "objects": [
+            "laundry detergent",
+            "washing machine"
+        ],
+        "event_caption": "pretending to put laundry detergent onto a washing machine",
+        "conditions": {
+            "preconditions": [
+                "A pack/container of laundry detergent is present.",
+                "A washing machine is present.",
+                "A hand/cup to pick up and pour the detergent is visible.",
+                "The hand/cup holding the detergent is brought close to the washing machine."
+            ],
+            "postconditions": [
+                "There is no detergent in the washing machine."
+            ]
+        },
+        "input_tokens": 57,
+        "output_tokens": 53,
+        "total_tokens": 110,
+        "cost": "$0.000040"
+    },
+    {
+        "video_id": "193283",
+        "objects": [
+            "water",
+            "mug"
+        ],
+        "event_caption": "pretending to pour water out of a mug, but the mug is empty",
+        "conditions": {
+            "preconditions": [
+                "The mug is held by a hand/object.",
+                "The hand/object performs a pouring action."
+            ],
+            "postconditions": [
+                "No liquid drains from the mug.",
+                "The mug is empty."
+            ]
+        },
+        "input_tokens": 61,
+        "output_tokens": 47,
+        "total_tokens": 108,
+        "cost": "$0.000037"
+    },
+    {
+        "video_id": "20890",
+        "objects": [
+            "box"
+        ],
+        "event_caption": "pretending to close a box without actually closing it",
+        "conditions": {
+            "preconditions": [
+                "A box is present.",
+                "The box is open.",
+                "A hand/object is visible.",
+                "The hand/object is either close to, or in contact with the box."
+            ],
+            "postconditions": [
+                "The box is open."
+            ]
+        },
+        "input_tokens": 57,
+        "output_tokens": 47,
+        "total_tokens": 104,
+        "cost": "$0.000037"
+    },
+    {
+        "video_id": "98966",
+        "objects": [
+            "book"
+        ],
+        "event_caption": "pretending to open book without actually opening it",
+        "conditions": {
+            "preconditions": [
+                "A book is present.",
+                "The book is closed.",
+                "A hand/object is visible.",
+                "The hand/object is either close to, or in contact with the book."
+            ],
+            "postconditions": [
+                "The book is closed."
+            ]
+        },
+        "input_tokens": 56,
+        "output_tokens": 55,
+        "total_tokens": 111,
+        "cost": "$0.000041"
+    },
+    {
+        "video_id": "119911",
+        "objects": [
+            "cellphone",
+            "table"
+        ],
+        "event_caption": "pretending to take cellphone from table",
+        "conditions": {
+            "preconditions": [
+                "A cellphone is placed on a table.",
+                "A hand/object is visible.",
+                "The hand/object is either close to, or in contact with the cellphone."
+            ],
+            "postconditions": [
+                "The cellphone is on the table."
+            ]
+        },
+        "input_tokens": 54,
+        "output_tokens": 40,
+        "total_tokens": 94,
+        "cost": "$0.000032"
+    },
+    {
+        "video_id": "13467",
+        "objects": [
+            "dog"
+        ],
+        "event_caption": "poking a dog so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "A dog is present in the vicinity.",
+                "A finger/object is visible.",
+                "The finger/object is either close to, or in contact with the dog."
+            ],
+            "postconditions": [
+                "The body of the dog is still or slightly moves."
+            ]
+        },
+        "input_tokens": 60,
+        "output_tokens": 39,
+        "total_tokens": 99,
+        "cost": "$0.000032"
+    },
+    {
+        "video_id": "118748",
+        "objects": [
+            "cup"
+        ],
+        "event_caption": "poking cup so that it falls over",
+        "conditions": {
+            "preconditions": [
+                "A cup is placed on a surface.",
+                "The cup is upright.",
+                "A finger/object is visible.",
+                "The finger/object is in contact with the cup."
+            ],
+            "postconditions": [
+                "The cup is on its side, upside down on the surface or not visible."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 56,
+        "total_tokens": 111,
+        "cost": "$0.000042"
+    },
+    {
+        "video_id": "140212",
+        "objects": [
+            "lipstick"
+        ],
+        "event_caption": "poking lipstick so that it falls over",
+        "conditions": {
+            "preconditions": [
+                "Lipstick is present.",
+                "Lipstick is standing upright.",
+                "A finger/object is visible.",
+                "The finger/object is in contact with the lipstick."
+            ],
+            "postconditions": [
+                "Lipstick is not upright."
+            ]
+        },
+        "input_tokens": 55,
+        "output_tokens": 37,
+        "total_tokens": 92,
+        "cost": "$0.000030"
+    },
+    {
+        "video_id": "218363",
+        "objects": [
+            "jar"
+        ],
+        "event_caption": "closing a jar",
+        "conditions": {
+            "preconditions": [
+                "A jar is present.",
+                "The jar is open.",
+                "A jar lid is present.",
+                "A hand/object is visible.",
+                "The hand/object holds the jar lid."
+            ],
+            "postconditions": [
+                "The jar is closed.",
+                "The lid is on top of the jar."
+            ]
+        },
+        "input_tokens": 51,
+        "output_tokens": 37,
+        "total_tokens": 88,
+        "cost": "$0.000030"
+    },
+    {
+        "video_id": "87164",
+        "objects": [
+            "cup"
+        ],
+        "event_caption": "poking a cup so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "A cup is present.",
+                "The cup is on a surface.",
+                "A finger/object is visible.",
+                "The finger/object is in contact with the cup."
+            ],
+            "postconditions": [
+                "The cup is still or moves slightly."
+            ]
+        },
+        "input_tokens": 60,
+        "output_tokens": 63,
+        "total_tokens": 123,
+        "cost": "$0.000047"
+    },
+    {
+        "video_id": "165841",
+        "objects": [
+            "stuffed animal"
+        ],
+        "event_caption": "poking stuffed animal so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "A stuffed animal is present.",
+                "A finger/object is visible.",
+                "The finger/object is in contact with the stuffed animal."
+            ],
+            "postconditions": [
+                "The stuffed animal is still or moves slightly."
+            ]
+        },
+        "input_tokens": 60,
+        "output_tokens": 47,
+        "total_tokens": 107,
+        "cost": "$0.000037"
+    }
+]

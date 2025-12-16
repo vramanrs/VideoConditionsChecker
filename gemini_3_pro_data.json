@@ -1,0 +1,438 @@
+[
+    {
+        "video_id": "81521",
+        "objects": [
+            "wooden spoon",
+            "table",
+            "person",
+            "hand"
+        ],
+        "event_caption": "putting wooden spoon that cannot actually stand upright on the table, so it falls on its side",
+        "conditions": {
+            "preconditions": [
+                "person is holding the wooden spoon",
+                "person positions the spoon vertically on the table surface"
+            ],
+            "postconditions": [
+                "person releases the wooden spoon",
+                "wooden spoon loses vertical balance",
+                "wooden spoon comes to rest on its side on the table"
+            ]
+        }
+    },
+    {
+        "video_id": "62474",
+        "objects": [
+            "person",
+            "highliner",
+            "hand",
+            "surface"
+        ],
+        "event_caption": "pretending to pick highliner up",
+        "conditions": {
+            "preconditions": [
+                "highliner is resting on a surface",
+                "person is near the highliner",
+                "person's hand is empty"
+            ],
+            "postconditions": [
+                "highliner remains resting on the surface",
+                "person's hand remains empty",
+                "highliner is not held by the person"
+            ]
+        }
+    },
+    {
+        "video_id": "203916",
+        "objects": [
+            "water bottle",
+            "person",
+            "hand",
+            "finger",
+            "surface"
+        ],
+        "event_caption": "poking water bottle so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "water bottle is resting stationary on a surface",
+                "person's hand or finger is in proximity to the water bottle"
+            ],
+            "postconditions": [
+                "person's hand or finger makes physical contact with the water bottle",
+                "water bottle remains standing on the surface",
+                "water bottle location remains virtually unchanged"
+            ]
+        }
+    },
+    {
+        "video_id": "133167",
+        "objects": [
+            "marker",
+            "hand",
+            "finger",
+            "surface",
+            "person"
+        ],
+        "event_caption": "pushing marker so that it slightly moves",
+        "conditions": {
+            "preconditions": [
+                "marker is resting stationary on a surface",
+                "hand or finger is in close proximity to the marker"
+            ],
+            "postconditions": [
+                "hand or finger makes physical contact with the marker",
+                "marker is located at a new position on the surface",
+                "the displacement of the marker is small"
+            ]
+        }
+    },
+    {
+        "video_id": "184621",
+        "objects": [
+            "currency",
+            "feather",
+            "paper",
+            "air",
+            "surface"
+        ],
+        "event_caption": "currency falling like a feather or paper",
+        "conditions": {
+            "preconditions": [
+                "currency is elevated above a surface",
+                "currency is unsupported in the air",
+                "environment contains air to provide resistance"
+            ],
+            "postconditions": [
+                "currency rests on the lower surface",
+                "currency is at a lower elevation than its starting point"
+            ]
+        }
+    },
+    {
+        "video_id": "35628",
+        "objects": [
+            "lighter",
+            "surface",
+            "person",
+            "hand"
+        ],
+        "event_caption": "pretending to put lighter on a surface",
+        "conditions": {
+            "preconditions": [
+                "person is holding the lighter",
+                "surface is within reach of the person"
+            ],
+            "postconditions": [
+                "hand approaches the surface with the lighter",
+                "lighter is not released",
+                "lighter remains in the person's hand"
+            ]
+        }
+    },
+    {
+        "video_id": "29556",
+        "objects": [
+            "bottle",
+            "another bottle",
+            "hand",
+            "person",
+            "surface"
+        ],
+        "event_caption": "Pretending to put bottle next to bottle",
+        "conditions": {
+            "preconditions": [
+                "person is holding a bottle",
+                "another bottle is resting on a surface",
+                "person is within reach of the stationary bottle"
+            ],
+            "postconditions": [
+                "held bottle is moved close to the stationary bottle",
+                "held bottle is not released onto the surface",
+                "held bottle remains in the person's hand"
+            ]
+        }
+    },
+    {
+        "video_id": "156507",
+        "objects": [
+            "suitcase",
+            "hand",
+            "person",
+            "surface"
+        ],
+        "event_caption": "pretending to scoop suitcase up with hand",
+        "conditions": {
+            "preconditions": [
+                "suitcase is resting on a surface",
+                "person is in close proximity to the suitcase",
+                "person's hand is empty"
+            ],
+            "postconditions": [
+                "hand performs a scooping motion near or under the suitcase",
+                "suitcase remains resting on the surface",
+                "suitcase is not lifted into the air"
+            ]
+        }
+    },
+    {
+        "video_id": "70565",
+        "objects": [
+            "drawer",
+            "person",
+            "hand",
+            "cabinet"
+        ],
+        "event_caption": "pretending to open drawer without actually opening it",
+        "conditions": {
+            "preconditions": [
+                "drawer is in a closed position",
+                "person is positioned within reach of the drawer",
+                "person's hand is free"
+            ],
+            "postconditions": [
+                "person's hand approaches or touches the drawer handle",
+                "drawer remains in the closed position",
+                "drawer does not slide outward"
+            ]
+        }
+    },
+    {
+        "video_id": "7675",
+        "objects": [
+            "laundry detergent",
+            "washing machine",
+            "person",
+            "hand",
+            "surface"
+        ],
+        "event_caption": "pretending to put laundry detergent onto a washing machine",
+        "conditions": {
+            "preconditions": [
+                "person is holding the laundry detergent",
+                "washing machine is within reach",
+                "washing machine surface is accessible"
+            ],
+            "postconditions": [
+                "person moves the laundry detergent towards the washing machine",
+                "laundry detergent is not released onto the washing machine",
+                "laundry detergent remains in the person's hand"
+            ]
+        }
+    },
+    {
+        "video_id": "193283",
+        "objects": [
+            "mug",
+            "water",
+            "person",
+            "hand"
+        ],
+        "event_caption": "pretending to pour water out of a mug, but the mug is empty",
+        "conditions": {
+            "preconditions": [
+                "mug contains no water",
+                "person is holding the mug"
+            ],
+            "postconditions": [
+                "mug is tilted or inverted",
+                "no water flows out of the mug",
+                "mug remains empty"
+            ]
+        }
+    },
+    {
+        "video_id": "20890",
+        "objects": [
+            "box",
+            "lid",
+            "person",
+            "hand"
+        ],
+        "event_caption": "pretending to close a box without actually closing it",
+        "conditions": {
+            "preconditions": [
+                "box is in an open state",
+                "person is within reach of the box"
+            ],
+            "postconditions": [
+                "person moves hand towards the box lid or flap",
+                "box remains in an open state",
+                "lid or flap is not fully shut or latched"
+            ]
+        }
+    },
+    {
+        "video_id": "98966",
+        "objects": [
+            "book",
+            "person",
+            "hand"
+        ],
+        "event_caption": "pretending to open book without actually opening it",
+        "conditions": {
+            "preconditions": [
+                "book is in a closed position",
+                "person is holding or is within reach of the book"
+            ],
+            "postconditions": [
+                "hand approaches or touches the edge of the book cover",
+                "hand simulates an opening motion",
+                "book cover is not lifted",
+                "book remains closed"
+            ]
+        }
+    },
+    {
+        "video_id": "119911",
+        "objects": [
+            "cellphone",
+            "table",
+            "person",
+            "hand"
+        ],
+        "event_caption": "pretending to take cellphone from table",
+        "conditions": {
+            "preconditions": [
+                "cellphone is resting on the table",
+                "person is positioned within reach of the table",
+                "person's hand is empty"
+            ],
+            "postconditions": [
+                "person's hand reaches towards the cellphone",
+                "cellphone is not lifted from the table",
+                "cellphone remains resting on the table",
+                "person's hand remains empty"
+            ]
+        }
+    },
+    {
+        "video_id": "13467",
+        "objects": [
+            "dog",
+            "person",
+            "hand",
+            "finger"
+        ],
+        "event_caption": "poking a dog so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "dog is resting or standing stationary",
+                "person's hand or finger is in close proximity to the dog"
+            ],
+            "postconditions": [
+                "person's hand or finger makes light physical contact with the dog",
+                "dog remains in its original position",
+                "dog does not physically react or move significantly"
+            ]
+        }
+    },
+    {
+        "video_id": "118748",
+        "objects": [
+            "cup",
+            "hand",
+            "finger",
+            "surface",
+            "person"
+        ],
+        "event_caption": "poking cup so that it falls over",
+        "conditions": {
+            "preconditions": [
+                "cup is standing upright on a surface",
+                "person's finger is in close proximity to the cup"
+            ],
+            "postconditions": [
+                "person's finger makes physical contact with the cup",
+                "cup loses its balance",
+                "cup tips over and lies on its side"
+            ]
+        }
+    },
+    {
+        "video_id": "140212",
+        "objects": [
+            "lipstick",
+            "hand",
+            "finger",
+            "surface",
+            "person"
+        ],
+        "event_caption": "poking lipstick so that it falls over",
+        "conditions": {
+            "preconditions": [
+                "lipstick is standing upright on a surface",
+                "hand or finger is in close proximity to the lipstick"
+            ],
+            "postconditions": [
+                "finger makes physical contact with the lipstick",
+                "lipstick loses balance",
+                "lipstick rests on its side on the surface"
+            ]
+        }
+    },
+    {
+        "video_id": "218363",
+        "objects": [
+            "jar",
+            "lid",
+            "hand",
+            "person"
+        ],
+        "event_caption": "closing a jar",
+        "conditions": {
+            "preconditions": [
+                "jar is open",
+                "lid is separated from or loose on the jar",
+                "hand is holding or touching the lid"
+            ],
+            "postconditions": [
+                "lid covers the jar opening",
+                "lid is secured or tightened",
+                "jar is closed"
+            ]
+        }
+    },
+    {
+        "video_id": "87164",
+        "objects": [
+            "cup",
+            "person",
+            "finger",
+            "surface"
+        ],
+        "event_caption": "poking a cup so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "cup is resting stationary on a surface",
+                "person's finger is in close proximity to the cup"
+            ],
+            "postconditions": [
+                "person's finger makes physical contact with the cup",
+                "cup remains standing upright",
+                "cup's position remains effectively unchanged"
+            ]
+        }
+    },
+    {
+        "video_id": "165841",
+        "objects": [
+            "stuffed animal",
+            "person",
+            "hand",
+            "finger",
+            "surface"
+        ],
+        "event_caption": "poking stuffed animal so lightly that it doesn't or almost doesn't move",
+        "conditions": {
+            "preconditions": [
+                "stuffed animal is resting stationary on a surface",
+                "person's finger is in close proximity to the stuffed animal"
+            ],
+            "postconditions": [
+                "person's finger makes physical contact with the stuffed animal",
+                "stuffed animal remains in its original location",
+                "stuffed animal does not fall over or change orientation"
+            ]
+        }
+    }
+]
